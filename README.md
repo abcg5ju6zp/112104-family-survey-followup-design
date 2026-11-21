@@ -21,7 +21,7 @@ python3 -m unittest discover -s tests -v
 - `item_crosswalk.csv`。两版量表的条目、单位和可比模式。仅在 direction 和 mode 相同且 comparable=1 时按 scale 到共同刻度。 主键由 `instrument`、`item` 确定。
 - `care_links.csv`。家庭、照护人与照护对象的有效关系。 主键由 `link` 确定。
 - `consent.csv`。授权适用范围为联系、对外分析或两者。撤回从登记日期适用。 主键由 `caregiver`、`effective`、`scope` 确定。
-- `draws.csv`。抽样登记。双站同一关系的名单由中心同次抽签，不能将该关系的重复发放视为独立抽签。 主键由 `sample` 确定。
+- `draws.csv`。抽样登记。双站同一关系的名单由中心同次抽签。不同照护关系分别独立抽取。 主键由 `sample` 确定。
 - `contacts.csv`。已实施的联系和最终或待决处置。 主键由 `sample`、`day` 确定。
 - `answers.csv`。原始答题及作答身份。无行表示该题无答复。 主键由 `sample`、`item` 确定。
 - `duplicate_proofs.csv`。已核实两份回收对应同一答题来源。 主键由 `left`、`right` 确定。
