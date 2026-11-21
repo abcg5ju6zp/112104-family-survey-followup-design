@@ -1,0 +1,5 @@
+round,mode,slots,max_tries_per_household
+S2,phone,8,2
+S2,accessible_phone,3,2
+S3,phone,10,2
+S3,accessible_phone,2,2

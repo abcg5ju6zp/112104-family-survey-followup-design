@@ -1,0 +1,7 @@
+instrument,item,dimension,unit,mode,scale,direction,comparable
+V1,Q2,时间负担,caregiver,phone,1,up,1
+V2,Q4,时间负担,caregiver,phone,2,up,1
+V2,Q4W,时间负担,caregiver,web,2,up,0
+V1,Q5,上门协调,relationship,phone,1,up,1
+V2,Q8,上门协调,relationship,phone,1,up,1
+V2,Q9,上门协调,relationship,proxy,1,up,0
