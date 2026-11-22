@@ -1,0 +1,4361 @@
+{
+  "说明": {
+    "运行日期": "2026-11-22",
+    "统计单位": "关系单位=老人照护关系(服务条目)；照护者单位=照护者本人(个人条目)",
+    "权重": "设计权重=实际入样概率的倒数；双站同关系为中心同次抽签不重复计权",
+    "共同刻度": "仅 comparable=1 且 direction/mode 相同的条目按 scale 换算",
+    "支撑阈值": "加权估计有效样本量 ESS < 5.0 判定支撑不足",
+    "缺答处理": "组内无人回答不以另一组均值替补；结构性缺证按同意范围单列限制"
+  },
+  "合规标记": [
+    {
+      "round": "S2",
+      "link": "R03",
+      "household": "H02",
+      "caregiver": "C03",
+      "contact_day": "2026-07-12",
+      "flag": "联系授权撤回后仍发生联系，后续不得再联系"
+    },
+    {
+      "round": "S2",
+      "link": "R07",
+      "household": "H04",
+      "caregiver": "C07",
+      "contact_day": "2026-07-12",
+      "flag": "联系授权撤回后仍发生联系，后续不得再联系"
+    },
+    {
+      "round": "S2",
+      "link": "R07",
+      "household": "H04",
+      "caregiver": "C07",
+      "contact_day": "2026-07-12",
+      "flag": "对外分析授权失效，该轮材料不进入对外估计"
+    },
+    {
+      "round": "S2",
+      "link": "R08",
+      "household": "H04",
+      "caregiver": "C07",
+      "contact_day": "2026-07-12",
+      "flag": "联系授权撤回后仍发生联系，后续不得再联系"
+    },
+    {
+      "round": "S2",
+      "link": "R08",
+      "household": "H04",
+      "caregiver": "C07",
+      "contact_day": "2026-07-12",
+      "flag": "对外分析授权失效，该轮材料不进入对外估计"
+    },
+    {
+      "round": "S2",
+      "link": "R24",
+      "household": "H24",
+      "caregiver": "C24",
+      "contact_day": "2026-07-12",
+      "flag": "对外分析授权失效，该轮材料不进入对外估计"
+    },
+    {
+      "round": "S2",
+      "caregiver": "C24",
+      "households": [
+        "H24"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "link": "R03",
+      "household": "H02",
+      "caregiver": "C03",
+      "contact_day": "2026-09-12",
+      "flag": "联系授权撤回后仍发生联系，后续不得再联系"
+    },
+    {
+      "round": "S3",
+      "link": "R07",
+      "household": "H04",
+      "caregiver": "C07",
+      "contact_day": "2026-09-12",
+      "flag": "联系授权撤回后仍发生联系，后续不得再联系"
+    },
+    {
+      "round": "S3",
+      "link": "R07",
+      "household": "H04",
+      "caregiver": "C07",
+      "contact_day": "2026-09-12",
+      "flag": "对外分析授权失效，该轮材料不进入对外估计"
+    },
+    {
+      "round": "S3",
+      "link": "R08",
+      "household": "H04",
+      "caregiver": "C07",
+      "contact_day": "2026-09-12",
+      "flag": "联系授权撤回后仍发生联系，后续不得再联系"
+    },
+    {
+      "round": "S3",
+      "link": "R08",
+      "household": "H04",
+      "caregiver": "C07",
+      "contact_day": "2026-09-12",
+      "flag": "对外分析授权失效，该轮材料不进入对外估计"
+    },
+    {
+      "round": "S3",
+      "link": "R22",
+      "household": "H22",
+      "caregiver": "C22",
+      "contact_day": "2026-09-12",
+      "flag": "联系授权撤回后仍发生联系，后续不得再联系"
+    },
+    {
+      "round": "S3",
+      "link": "R24",
+      "household": "H24",
+      "caregiver": "C24",
+      "contact_day": "2026-09-12",
+      "flag": "对外分析授权失效，该轮材料不进入对外估计"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C03",
+      "households": [
+        "H02"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C04",
+      "households": [
+        "H02"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C11",
+      "households": [
+        "H11"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C14",
+      "households": [
+        "H14"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C17",
+      "households": [
+        "H17"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C21",
+      "households": [
+        "H21"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C24",
+      "households": [
+        "H24"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C25",
+      "households": [
+        "H25"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C31",
+      "households": [
+        "H31"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C32",
+      "households": [
+        "H32"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C35",
+      "households": [
+        "H35"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C38",
+      "households": [
+        "H38"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C39",
+      "households": [
+        "H39"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    },
+    {
+      "round": "S3",
+      "caregiver": "C98",
+      "households": [
+        "H28"
+      ],
+      "flag": "处置为已回应但无任何可比答卷，需核账并优先再访"
+    }
+  ],
+  "条目排除明细": [
+    {
+      "round": "S1",
+      "link": "R07",
+      "item": "DUPLICATE",
+      "reason": "已核实重复回收合并: ['S1-07-1']"
+    },
+    {
+      "round": "S2",
+      "link": "R07",
+      "item": "DUPLICATE",
+      "reason": "已核实重复回收合并: ['S2-07-1']"
+    },
+    {
+      "round": "S2",
+      "link": "R25",
+      "item": "Q9",
+      "reason": "关系条目不可比（代答等），不进入共同刻度"
+    },
+    {
+      "round": "S2",
+      "link": "R35",
+      "item": "Q9",
+      "reason": "关系条目不可比（代答等），不进入共同刻度"
+    },
+    {
+      "round": "S2",
+      "caregiver": "C24",
+      "item": "Q4W",
+      "reason": "照护者条目不可比（网络模式等），不进入共同刻度"
+    }
+  ],
+  "覆盖台账": {
+    "上门协调": [
+      {
+        "round": "S1",
+        "unit": "relationship",
+        "group": "城区",
+        "frame_units": 14.0,
+        "selected_units": 12.0,
+        "responded_units": 5.0,
+        "dispositions": {
+          "responded": 5.0,
+          "no_contact": 2.0,
+          "refused": 2.0,
+          "ineligible": 1.0,
+          "unclosed": 2.0
+        },
+        "answered_by_dimension": {
+          "上门协调": 4.0
+        },
+        "publication_blocked_units": 0.0,
+        "contact_blocked_units": 0.0,
+        "weighted_coverage": 0.4167
+      },
+      {
+        "round": "S1",
+        "unit": "relationship",
+        "group": "有沟通支持需求",
+        "frame_units": 14.0,
+        "selected_units": 12.0,
+        "responded_units": 6.0,
+        "dispositions": {
+          "responded": 6.0,
+          "no_contact": 2.0,
+          "refused": 1.0,
+          "ineligible": 2.0,
+          "unclosed": 1.0
+        },
+        "answered_by_dimension": {
+          "上门协调": 5.0
+        },
+        "publication_blocked_units": 0.0,
+        "contact_blocked_units": 0.0,
+        "weighted_coverage": 0.5
+      },
+      {
+        "round": "S1",
+        "unit": "relationship",
+        "group": "近郊",
+        "frame_units": 14.0,
+        "selected_units": 12.0,
+        "responded_units": 4.0,
+        "dispositions": {
+          "responded": 4.0,
+          "no_contact": 2.0,
+          "refused": 2.0,
+          "ineligible": 2.0,
+          "unclosed": 2.0
+        },
+        "answered_by_dimension": {
+          "上门协调": 3.0
+        },
+        "publication_blocked_units": 0.0,
+        "contact_blocked_units": 0.0,
+        "weighted_coverage": 0.3333
+      },
+      {
+        "round": "S2",
+        "unit": "relationship",
+        "group": "城区",
+        "frame_units": 14.0,
+        "selected_units": 12.0,
+        "responded_units": 5.0,
+        "dispositions": {
+          "responded": 5.0,
+          "no_contact": 2.0,
+          "refused": 2.0,
+          "ineligible": 1.0,
+          "unclosed": 2.0
+        },
+        "answered_by_dimension": {
+          "上门协调": 2.0
+        },
+        "publication_blocked_units": 1.0,
+        "contact_blocked_units": 1.0,
+        "weighted_coverage": 0.3333
+      },
+      {
+        "round": "S2",
+        "unit": "relationship",
+        "group": "有沟通支持需求",
+        "frame_units": 14.0,
+        "selected_units": 12.0,
+        "responded_units": 6.0,
+        "dispositions": {
+          "responded": 6.0,
+          "no_contact": 2.0,
+          "refused": 1.0,
+          "ineligible": 2.0,
+          "unclosed": 1.0
+        },
+        "answered_by_dimension": {
+          "上门协调": 4.0
+        },
+        "publication_blocked_units": 1.0,
+        "contact_blocked_units": 1.0,
+        "weighted_coverage": 0.5
+      },
+      {
+        "round": "S2",
+        "unit": "relationship",
+        "group": "近郊",
+        "frame_units": 14.0,
+        "selected_units": 12.0,
+        "responded_units": 4.0,
+        "dispositions": {
+          "responded": 4.0,
+          "no_contact": 2.0,
+          "refused": 2.0,
+          "ineligible": 2.0,
+          "unclosed": 2.0
+        },
+        "answered_by_dimension": {
+          "上门协调": 2.0
+        },
+        "publication_blocked_units": 1.0,
+        "contact_blocked_units": 1.0,
+        "weighted_coverage": 0.25
+      },
+      {
+        "round": "S3",
+        "unit": "relationship",
+        "group": "城区",
+        "frame_units": 14.0,
+        "selected_units": 12.0,
+        "responded_units": 5.0,
+        "dispositions": {
+          "responded": 5.0,
+          "no_contact": 2.0,
+          "refused": 2.0,
+          "ineligible": 1.0,
+          "unclosed": 2.0
+        },
+        "answered_by_dimension": {},
+        "publication_blocked_units": 1.0,
+        "contact_blocked_units": 2.0,
+        "weighted_coverage": 0.3333
+      },
+      {
+        "round": "S3",
+        "unit": "relationship",
+        "group": "有沟通支持需求",
+        "frame_units": 14.0,
+        "selected_units": 12.0,
+        "responded_units": 6.0,
+        "dispositions": {
+          "responded": 6.0,
+          "no_contact": 2.0,
+          "refused": 1.0,
+          "ineligible": 2.0,
+          "unclosed": 1.0
+        },
+        "answered_by_dimension": {},
+        "publication_blocked_units": 1.0,
+        "contact_blocked_units": 1.0,
+        "weighted_coverage": 0.5
+      },
+      {
+        "round": "S3",
+        "unit": "relationship",
+        "group": "近郊",
+        "frame_units": 14.0,
+        "selected_units": 12.0,
+        "responded_units": 4.0,
+        "dispositions": {
+          "responded": 4.0,
+          "no_contact": 2.0,
+          "refused": 2.0,
+          "ineligible": 2.0,
+          "unclosed": 2.0
+        },
+        "answered_by_dimension": {},
+        "publication_blocked_units": 1.0,
+        "contact_blocked_units": 1.0,
+        "weighted_coverage": 0.25
+      }
+    ],
+    "时间负担": [
+      {
+        "round": "S1",
+        "unit": "caregiver",
+        "group": "城区",
+        "frame_units": 13.5,
+        "selected_units": 11.5,
+        "responded_units": 4.0,
+        "dispositions": {
+          "responded": 4.0,
+          "no_contact": 2.5,
+          "refused": 2.0,
+          "ineligible": 1.0,
+          "unclosed": 2.0
+        },
+        "answered_by_dimension": {
+          "时间负担": 4.5
+        },
+        "publication_blocked_units": 0.0,
+        "contact_blocked_units": 0.0,
+        "weighted_coverage": 0.3478
+      },
+      {
+        "round": "S1",
+        "unit": "caregiver",
+        "group": "有沟通支持需求",
+        "frame_units": 13.0,
+        "selected_units": 11.0,
+        "responded_units": 6.0,
+        "dispositions": {
+          "responded": 6.0,
+          "no_contact": 1.5,
+          "refused": 1.0,
+          "ineligible": 2.5,
+          "unclosed": 0.0
+        },
+        "answered_by_dimension": {
+          "时间负担": 6.5
+        },
+        "publication_blocked_units": 0.0,
+        "contact_blocked_units": 0.0,
+        "weighted_coverage": 0.5455
+      },
+      {
+        "round": "S1",
+        "unit": "caregiver",
+        "group": "近郊",
+        "frame_units": 13.5,
+        "selected_units": 11.5,
+        "responded_units": 4.0,
+        "dispositions": {
+          "responded": 4.0,
+          "no_contact": 2.0,
+          "refused": 2.0,
+          "ineligible": 1.5,
+          "unclosed": 2.0
+        },
+        "answered_by_dimension": {
+          "时间负担": 4.0
+        },
+        "publication_blocked_units": 0.0,
+        "contact_blocked_units": 0.0,
+        "weighted_coverage": 0.3478
+      },
+      {
+        "round": "S2",
+        "unit": "caregiver",
+        "group": "城区",
+        "frame_units": 13.5,
+        "selected_units": 11.5,
+        "responded_units": 4.0,
+        "dispositions": {
+          "responded": 4.0,
+          "no_contact": 2.5,
+          "refused": 2.0,
+          "ineligible": 1.0,
+          "unclosed": 2.0
+        },
+        "answered_by_dimension": {
+          "时间负担": 4.0
+        },
+        "publication_blocked_units": 0.5,
+        "contact_blocked_units": 0.5,
+        "weighted_coverage": 0.3478
+      },
+      {
+        "round": "S2",
+        "unit": "caregiver",
+        "group": "有沟通支持需求",
+        "frame_units": 13.0,
+        "selected_units": 11.0,
+        "responded_units": 6.0,
+        "dispositions": {
+          "responded": 6.0,
+          "no_contact": 1.5,
+          "refused": 1.0,
+          "ineligible": 2.5,
+          "unclosed": 0.0
+        },
+        "answered_by_dimension": {
+          "时间负担": 6.0
+        },
+        "publication_blocked_units": 0.5,
+        "contact_blocked_units": 0.5,
+        "weighted_coverage": 0.5455
+      },
+      {
+        "round": "S2",
+        "unit": "caregiver",
+        "group": "近郊",
+        "frame_units": 13.5,
+        "selected_units": 11.5,
+        "responded_units": 4.0,
+        "dispositions": {
+          "responded": 4.0,
+          "no_contact": 2.0,
+          "refused": 2.0,
+          "ineligible": 1.5,
+          "unclosed": 2.0
+        },
+        "answered_by_dimension": {
+          "时间负担": 3.0
+        },
+        "publication_blocked_units": 1.0,
+        "contact_blocked_units": 1.0,
+        "weighted_coverage": 0.2609
+      },
+      {
+        "round": "S3",
+        "unit": "caregiver",
+        "group": "城区",
+        "frame_units": 13.5,
+        "selected_units": 11.5,
+        "responded_units": 4.0,
+        "dispositions": {
+          "responded": 4.0,
+          "no_contact": 2.5,
+          "refused": 2.0,
+          "ineligible": 1.0,
+          "unclosed": 2.0
+        },
+        "answered_by_dimension": {},
+        "publication_blocked_units": 0.5,
+        "contact_blocked_units": 1.5,
+        "weighted_coverage": 0.3478
+      },
+      {
+        "round": "S3",
+        "unit": "caregiver",
+        "group": "有沟通支持需求",
+        "frame_units": 13.0,
+        "selected_units": 11.0,
+        "responded_units": 6.0,
+        "dispositions": {
+          "responded": 6.0,
+          "no_contact": 1.5,
+          "refused": 1.0,
+          "ineligible": 2.5,
+          "unclosed": 0.0
+        },
+        "answered_by_dimension": {},
+        "publication_blocked_units": 0.5,
+        "contact_blocked_units": 0.5,
+        "weighted_coverage": 0.5455
+      },
+      {
+        "round": "S3",
+        "unit": "caregiver",
+        "group": "近郊",
+        "frame_units": 13.5,
+        "selected_units": 11.5,
+        "responded_units": 4.0,
+        "dispositions": {
+          "responded": 4.0,
+          "no_contact": 2.0,
+          "refused": 2.0,
+          "ineligible": 1.5,
+          "unclosed": 2.0
+        },
+        "answered_by_dimension": {},
+        "publication_blocked_units": 1.0,
+        "contact_blocked_units": 1.0,
+        "weighted_coverage": 0.2609
+      }
+    ]
+  },
+  "加权估计": {
+    "上门协调": [
+      {
+        "dimension": "上门协调",
+        "group": "城区",
+        "n": 4,
+        "effective_n": 4.0,
+        "weighted_mean": 3.0,
+        "support_note": "加权估计支撑不足（有效样本量低于阈值）"
+      },
+      {
+        "dimension": "上门协调",
+        "group": "近郊",
+        "n": 3,
+        "effective_n": 3.0,
+        "weighted_mean": 2.3333,
+        "support_note": "加权估计支撑不足（有效样本量低于阈值）"
+      },
+      {
+        "dimension": "上门协调",
+        "group": "有沟通支持需求",
+        "n": 5,
+        "effective_n": 5.0,
+        "weighted_mean": 3.2,
+        "support_note": "可支撑加权估计"
+      },
+      {
+        "dimension": "上门协调",
+        "group": "城区",
+        "n": 2,
+        "effective_n": 2.0,
+        "weighted_mean": 1.5,
+        "support_note": "加权估计支撑不足（有效样本量低于阈值）"
+      },
+      {
+        "dimension": "上门协调",
+        "group": "近郊",
+        "n": 2,
+        "effective_n": 2.0,
+        "weighted_mean": 1.5,
+        "support_note": "加权估计支撑不足（有效样本量低于阈值）"
+      },
+      {
+        "dimension": "上门协调",
+        "group": "有沟通支持需求",
+        "n": 4,
+        "effective_n": 4.0,
+        "weighted_mean": 3.25,
+        "support_note": "加权估计支撑不足（有效样本量低于阈值）"
+      },
+      {
+        "dimension": "上门协调",
+        "group": "城区",
+        "n": 0,
+        "effective_n": null,
+        "weighted_mean": null,
+        "support_note": "组内无可比答题，不做均值替补"
+      },
+      {
+        "dimension": "上门协调",
+        "group": "近郊",
+        "n": 0,
+        "effective_n": null,
+        "weighted_mean": null,
+        "support_note": "组内无可比答题，不做均值替补"
+      },
+      {
+        "dimension": "上门协调",
+        "group": "有沟通支持需求",
+        "n": 0,
+        "effective_n": null,
+        "weighted_mean": null,
+        "support_note": "组内无可比答题，不做均值替补"
+      }
+    ],
+    "时间负担": [
+      {
+        "dimension": "时间负担",
+        "group": "城区",
+        "n": 5,
+        "effective_n": 4.765,
+        "weighted_mean": 1.8889,
+        "support_note": "加权估计支撑不足（有效样本量低于阈值）"
+      },
+      {
+        "dimension": "时间负担",
+        "group": "近郊",
+        "n": 4,
+        "effective_n": 4.0,
+        "weighted_mean": 1.75,
+        "support_note": "加权估计支撑不足（有效样本量低于阈值）"
+      },
+      {
+        "dimension": "时间负担",
+        "group": "有沟通支持需求",
+        "n": 7,
+        "effective_n": 6.76,
+        "weighted_mean": 2.3846,
+        "support_note": "可支撑加权估计"
+      },
+      {
+        "dimension": "时间负担",
+        "group": "城区",
+        "n": 4,
+        "effective_n": 4.0,
+        "weighted_mean": 2.0,
+        "support_note": "加权估计支撑不足（有效样本量低于阈值）"
+      },
+      {
+        "dimension": "时间负担",
+        "group": "近郊",
+        "n": 3,
+        "effective_n": 3.0,
+        "weighted_mean": 6.0,
+        "support_note": "加权估计支撑不足（有效样本量低于阈值）"
+      },
+      {
+        "dimension": "时间负担",
+        "group": "有沟通支持需求",
+        "n": 6,
+        "effective_n": 6.0,
+        "weighted_mean": 4.0,
+        "support_note": "可支撑加权估计"
+      },
+      {
+        "dimension": "时间负担",
+        "group": "城区",
+        "n": 0,
+        "effective_n": null,
+        "weighted_mean": null,
+        "support_note": "组内无可比答题，不做均值替补"
+      },
+      {
+        "dimension": "时间负担",
+        "group": "近郊",
+        "n": 0,
+        "effective_n": null,
+        "weighted_mean": null,
+        "support_note": "组内无可比答题，不做均值替补"
+      },
+      {
+        "dimension": "时间负担",
+        "group": "有沟通支持需求",
+        "n": 0,
+        "effective_n": null,
+        "weighted_mean": null,
+        "support_note": "组内无可比答题，不做均值替补"
+      }
+    ]
+  },
+  "趋势与敏感性": {
+    "上门协调": [
+      {
+        "比较": "S1->S2",
+        "共同队列变化": {
+          "n_pairs": 7,
+          "effective_n": 6.231,
+          "earlier_mean": 3.0,
+          "later_mean": 2.3333,
+          "change": -0.6667,
+          "direction": "下降"
+        },
+        "样本构成与更换": {
+          "common_cohort": [
+            "P03",
+            "P04",
+            "P14",
+            "P17",
+            "P32",
+            "P38",
+            "P39"
+          ],
+          "only_in_earlier": [
+            "P07",
+            "P24",
+            "P25",
+            "P35"
+          ],
+          "only_in_later": [],
+          "caregiver_turnover": [
+            {
+              "resident": "P15",
+              "household": "H15",
+              "earlier_caregiver": "C15",
+              "later_caregiver": "C85"
+            },
+            {
+              "resident": "P16",
+              "household": "H16",
+              "earlier_caregiver": "C16",
+              "later_caregiver": "C86"
+            },
+            {
+              "resident": "P28",
+              "household": "H28",
+              "earlier_caregiver": "C28",
+              "later_caregiver": "C98"
+            },
+            {
+              "resident": "P40",
+              "household": "H40",
+              "earlier_caregiver": "C40",
+              "later_caregiver": "C110"
+            }
+          ],
+          "note": "仅后一轮对象为新加入或新照护者，不并入共同队列；仅前一轮对象为流失，其影响在敏感性缺证块中单列"
+        },
+        "分组敏感性": [
+          {
+            "group": "城区",
+            "paired": {
+              "n_pairs": 1,
+              "effective_n": 1.0,
+              "earlier_mean": 1.0,
+              "later_mean": 2.0,
+              "change": 1.0,
+              "direction": "上升"
+            },
+            "fillable_missing_units": [
+              "P25/R25"
+            ],
+            "low_scenario": {
+              "change": 0.5,
+              "direction": "上升"
+            },
+            "high_scenario": {
+              "change": 0.5,
+              "direction": "上升"
+            },
+            "verdict": "敏感性范围内方向不翻转，趋势成立"
+          },
+          {
+            "group": "近郊",
+            "paired": {
+              "n_pairs": 2,
+              "effective_n": 2.0,
+              "earlier_mean": 3.0,
+              "later_mean": 1.5,
+              "change": -1.5,
+              "direction": "下降"
+            },
+            "fillable_missing_units": [],
+            "low_scenario": {
+              "change": -1.5,
+              "direction": "下降"
+            },
+            "high_scenario": {
+              "change": -1.5,
+              "direction": "下降"
+            },
+            "verdict": "敏感性范围内方向不翻转，趋势成立"
+          },
+          {
+            "group": "有沟通支持需求",
+            "paired": {
+              "n_pairs": 4,
+              "effective_n": 4.0,
+              "earlier_mean": 3.5,
+              "later_mean": 3.25,
+              "change": -0.25,
+              "direction": "下降"
+            },
+            "fillable_missing_units": [
+              "P35/R35"
+            ],
+            "low_scenario": {
+              "change": -0.2,
+              "direction": "下降"
+            },
+            "high_scenario": {
+              "change": -0.2,
+              "direction": "下降"
+            },
+            "verdict": "敏感性范围内方向不翻转，趋势成立"
+          }
+        ]
+      },
+      {
+        "比较": "S2->S3",
+        "共同队列变化": {
+          "n_pairs": 0,
+          "effective_n": null,
+          "earlier_mean": null,
+          "later_mean": null,
+          "change": null,
+          "direction": "不可判定"
+        },
+        "样本构成与更换": {
+          "common_cohort": [],
+          "only_in_earlier": [
+            "P03",
+            "P04",
+            "P14",
+            "P17",
+            "P28",
+            "P32",
+            "P38",
+            "P39"
+          ],
+          "only_in_later": [],
+          "caregiver_turnover": [],
+          "note": "仅后一轮对象为新加入或新照护者，不并入共同队列；仅前一轮对象为流失，其影响在敏感性缺证块中单列"
+        },
+        "分组敏感性": [
+          {
+            "group": "城区",
+            "paired": {
+              "n_pairs": 0,
+              "effective_n": null,
+              "earlier_mean": null,
+              "later_mean": null,
+              "change": null,
+              "direction": "不可判定"
+            },
+            "fillable_missing_units": [
+              "P04/R04",
+              "P28/R28N"
+            ],
+            "low_scenario": {
+              "change": null,
+              "direction": "不可判定"
+            },
+            "high_scenario": {
+              "change": null,
+              "direction": "不可判定"
+            },
+            "verdict": "共同队列在该比较中零配对，趋势无法判定；可补证缺口 2 处"
+          },
+          {
+            "group": "近郊",
+            "paired": {
+              "n_pairs": 0,
+              "effective_n": null,
+              "earlier_mean": null,
+              "later_mean": null,
+              "change": null,
+              "direction": "不可判定"
+            },
+            "fillable_missing_units": [
+              "P39/R39"
+            ],
+            "low_scenario": {
+              "change": null,
+              "direction": "不可判定"
+            },
+            "high_scenario": {
+              "change": null,
+              "direction": "不可判定"
+            },
+            "verdict": "共同队列在该比较中零配对，趋势无法判定；可补证缺口 1 处"
+          },
+          {
+            "group": "有沟通支持需求",
+            "paired": {
+              "n_pairs": 0,
+              "effective_n": null,
+              "earlier_mean": null,
+              "later_mean": null,
+              "change": null,
+              "direction": "不可判定"
+            },
+            "fillable_missing_units": [
+              "P14/R14",
+              "P17/R17",
+              "P32/R32",
+              "P38/R38"
+            ],
+            "low_scenario": {
+              "change": null,
+              "direction": "不可判定"
+            },
+            "high_scenario": {
+              "change": null,
+              "direction": "不可判定"
+            },
+            "verdict": "共同队列在该比较中零配对，趋势无法判定；可补证缺口 4 处"
+          }
+        ]
+      }
+    ],
+    "时间负担": [
+      {
+        "比较": "S1->S2",
+        "共同队列变化": {
+          "n_pairs": 12,
+          "effective_n": 10.714,
+          "earlier_mean": 2.0667,
+          "later_mean": 4.4,
+          "change": 2.3333,
+          "direction": "上升"
+        },
+        "样本构成与更换": {
+          "common_cohort": [
+            [
+              "C03",
+              "近郊"
+            ],
+            [
+              "C04",
+              "城区"
+            ],
+            [
+              "C11",
+              "有沟通支持需求"
+            ],
+            [
+              "C14",
+              "有沟通支持需求"
+            ],
+            [
+              "C17",
+              "有沟通支持需求"
+            ],
+            [
+              "C21",
+              "近郊"
+            ],
+            [
+              "C25",
+              "城区"
+            ],
+            [
+              "C31",
+              "城区"
+            ],
+            [
+              "C32",
+              "有沟通支持需求"
+            ],
+            [
+              "C35",
+              "有沟通支持需求"
+            ],
+            [
+              "C38",
+              "有沟通支持需求"
+            ],
+            [
+              "C39",
+              "近郊"
+            ]
+          ],
+          "only_in_earlier": [
+            [
+              "C07",
+              "城区"
+            ],
+            [
+              "C07",
+              "有沟通支持需求"
+            ],
+            [
+              "C24",
+              "近郊"
+            ],
+            [
+              "C28",
+              "城区"
+            ]
+          ],
+          "only_in_later": [
+            [
+              "C98",
+              "城区"
+            ]
+          ],
+          "caregiver_turnover": [],
+          "note": "仅后一轮对象为新加入或新照护者，不并入共同队列；仅前一轮对象为流失，其影响在敏感性缺证块中单列"
+        },
+        "分组敏感性": [
+          {
+            "group": "城区",
+            "paired": {
+              "n_pairs": 3,
+              "effective_n": 3.0,
+              "earlier_mean": 2.0,
+              "later_mean": 2.0,
+              "change": 0.0,
+              "direction": "持平"
+            },
+            "fillable_missing_units": [],
+            "low_scenario": {
+              "change": 0.0,
+              "direction": "持平"
+            },
+            "high_scenario": {
+              "change": 0.0,
+              "direction": "持平"
+            },
+            "verdict": "敏感性范围内方向不翻转，趋势成立"
+          },
+          {
+            "group": "近郊",
+            "paired": {
+              "n_pairs": 3,
+              "effective_n": 3.0,
+              "earlier_mean": 1.6667,
+              "later_mean": 6.0,
+              "change": 4.3333,
+              "direction": "上升"
+            },
+            "fillable_missing_units": [],
+            "low_scenario": {
+              "change": 4.3333,
+              "direction": "上升"
+            },
+            "high_scenario": {
+              "change": 4.3333,
+              "direction": "上升"
+            },
+            "verdict": "敏感性范围内方向不翻转，趋势成立"
+          },
+          {
+            "group": "有沟通支持需求",
+            "paired": {
+              "n_pairs": 6,
+              "effective_n": 6.0,
+              "earlier_mean": 2.5,
+              "later_mean": 4.0,
+              "change": 1.5,
+              "direction": "上升"
+            },
+            "fillable_missing_units": [],
+            "low_scenario": {
+              "change": 1.5,
+              "direction": "上升"
+            },
+            "high_scenario": {
+              "change": 1.5,
+              "direction": "上升"
+            },
+            "verdict": "敏感性范围内方向不翻转，趋势成立"
+          }
+        ]
+      },
+      {
+        "比较": "S2->S3",
+        "共同队列变化": {
+          "n_pairs": 0,
+          "effective_n": null,
+          "earlier_mean": null,
+          "later_mean": null,
+          "change": null,
+          "direction": "不可判定"
+        },
+        "样本构成与更换": {
+          "common_cohort": [],
+          "only_in_earlier": [
+            [
+              "C03",
+              "近郊"
+            ],
+            [
+              "C04",
+              "城区"
+            ],
+            [
+              "C11",
+              "有沟通支持需求"
+            ],
+            [
+              "C14",
+              "有沟通支持需求"
+            ],
+            [
+              "C17",
+              "有沟通支持需求"
+            ],
+            [
+              "C21",
+              "近郊"
+            ],
+            [
+              "C25",
+              "城区"
+            ],
+            [
+              "C31",
+              "城区"
+            ],
+            [
+              "C32",
+              "有沟通支持需求"
+            ],
+            [
+              "C35",
+              "有沟通支持需求"
+            ],
+            [
+              "C38",
+              "有沟通支持需求"
+            ],
+            [
+              "C39",
+              "近郊"
+            ],
+            [
+              "C98",
+              "城区"
+            ]
+          ],
+          "only_in_later": [],
+          "caregiver_turnover": [],
+          "note": "仅后一轮对象为新加入或新照护者，不并入共同队列；仅前一轮对象为流失，其影响在敏感性缺证块中单列"
+        },
+        "分组敏感性": [
+          {
+            "group": "城区",
+            "paired": {
+              "n_pairs": 0,
+              "effective_n": null,
+              "earlier_mean": null,
+              "later_mean": null,
+              "change": null,
+              "direction": "不可判定"
+            },
+            "fillable_missing_units": [
+              "C04@城区",
+              "C25@城区",
+              "C31@城区",
+              "C98@城区"
+            ],
+            "low_scenario": {
+              "change": null,
+              "direction": "不可判定"
+            },
+            "high_scenario": {
+              "change": null,
+              "direction": "不可判定"
+            },
+            "verdict": "共同队列在该比较中零配对，趋势无法判定；可补证缺口 4 处"
+          },
+          {
+            "group": "近郊",
+            "paired": {
+              "n_pairs": 0,
+              "effective_n": null,
+              "earlier_mean": null,
+              "later_mean": null,
+              "change": null,
+              "direction": "不可判定"
+            },
+            "fillable_missing_units": [
+              "C21@近郊",
+              "C39@近郊"
+            ],
+            "low_scenario": {
+              "change": null,
+              "direction": "不可判定"
+            },
+            "high_scenario": {
+              "change": null,
+              "direction": "不可判定"
+            },
+            "verdict": "共同队列在该比较中零配对，趋势无法判定；可补证缺口 2 处"
+          },
+          {
+            "group": "有沟通支持需求",
+            "paired": {
+              "n_pairs": 0,
+              "effective_n": null,
+              "earlier_mean": null,
+              "later_mean": null,
+              "change": null,
+              "direction": "不可判定"
+            },
+            "fillable_missing_units": [
+              "C11@有沟通支持需求",
+              "C14@有沟通支持需求",
+              "C17@有沟通支持需求",
+              "C32@有沟通支持需求",
+              "C35@有沟通支持需求",
+              "C38@有沟通支持需求"
+            ],
+            "low_scenario": {
+              "change": null,
+              "direction": "不可判定"
+            },
+            "high_scenario": {
+              "change": null,
+              "direction": "不可判定"
+            },
+            "verdict": "共同队列在该比较中零配对，趋势无法判定；可补证缺口 6 处"
+          }
+        ]
+      }
+    ]
+  },
+  "缺证块": {
+    "上门协调": [
+      {
+        "round": "S1",
+        "unit": "relationship",
+        "dimension": "上门协调",
+        "group": "城区",
+        "blocks": {
+          "ineligible": [
+            "R13"
+          ],
+          "item_missing_or_noncomparable": [
+            "R31"
+          ],
+          "no_contact": [
+            "R01",
+            "R22"
+          ],
+          "not_drawn": [
+            "R10",
+            "R34"
+          ],
+          "refused": [
+            "R16",
+            "R37"
+          ],
+          "window_unclosed": [
+            "R19",
+            "R40"
+          ]
+        },
+        "structural_limits": []
+      },
+      {
+        "round": "S1",
+        "unit": "relationship",
+        "dimension": "上门协调",
+        "group": "近郊",
+        "blocks": {
+          "ineligible": [
+            "R06",
+            "R27"
+          ],
+          "item_missing_or_noncomparable": [
+            "R21"
+          ],
+          "no_contact": [
+            "R15",
+            "R36"
+          ],
+          "not_drawn": [
+            "R18",
+            "R42"
+          ],
+          "refused": [
+            "R09",
+            "R30"
+          ],
+          "window_unclosed": [
+            "R12",
+            "R33"
+          ]
+        },
+        "structural_limits": []
+      },
+      {
+        "round": "S1",
+        "unit": "relationship",
+        "dimension": "上门协调",
+        "group": "有沟通支持需求",
+        "blocks": {
+          "ineligible": [
+            "R20",
+            "R41"
+          ],
+          "item_missing_or_noncomparable": [
+            "R11"
+          ],
+          "no_contact": [
+            "R08",
+            "R29"
+          ],
+          "not_drawn": [
+            "R02",
+            "R26"
+          ],
+          "refused": [
+            "R23"
+          ],
+          "window_unclosed": [
+            "R05"
+          ]
+        },
+        "structural_limits": []
+      },
+      {
+        "round": "S2",
+        "unit": "relationship",
+        "dimension": "上门协调",
+        "group": "城区",
+        "blocks": {
+          "consent_publication_blocked": [
+            "R07"
+          ],
+          "ineligible": [
+            "R13"
+          ],
+          "item_missing_or_noncomparable": [
+            "R25",
+            "R31"
+          ],
+          "no_contact": [
+            "R01",
+            "R22"
+          ],
+          "not_drawn": [
+            "R10",
+            "R34"
+          ],
+          "refused": [
+            "R16N",
+            "R37"
+          ],
+          "window_unclosed": [
+            "R19",
+            "R40N"
+          ]
+        },
+        "structural_limits": [
+          "R07"
+        ]
+      },
+      {
+        "round": "S2",
+        "unit": "relationship",
+        "dimension": "上门协调",
+        "group": "近郊",
+        "blocks": {
+          "consent_publication_blocked": [
+            "R24"
+          ],
+          "ineligible": [
+            "R06",
+            "R27"
+          ],
+          "item_missing_or_noncomparable": [
+            "R21"
+          ],
+          "no_contact": [
+            "R15N",
+            "R36"
+          ],
+          "not_drawn": [
+            "R18",
+            "R42"
+          ],
+          "refused": [
+            "R09",
+            "R30"
+          ],
+          "window_unclosed": [
+            "R12",
+            "R33"
+          ]
+        },
+        "structural_limits": [
+          "R24"
+        ]
+      },
+      {
+        "round": "S2",
+        "unit": "relationship",
+        "dimension": "上门协调",
+        "group": "有沟通支持需求",
+        "blocks": {
+          "consent_publication_blocked": [
+            "R08"
+          ],
+          "ineligible": [
+            "R20",
+            "R41"
+          ],
+          "item_missing_or_noncomparable": [
+            "R11",
+            "R35"
+          ],
+          "no_contact": [
+            "R29"
+          ],
+          "not_drawn": [
+            "R02",
+            "R26"
+          ],
+          "refused": [
+            "R23"
+          ],
+          "window_unclosed": [
+            "R05"
+          ]
+        },
+        "structural_limits": [
+          "R08"
+        ]
+      },
+      {
+        "round": "S3",
+        "unit": "relationship",
+        "dimension": "上门协调",
+        "group": "城区",
+        "blocks": {
+          "consent_contact_blocked": [
+            "R22"
+          ],
+          "consent_publication_blocked": [
+            "R07"
+          ],
+          "ineligible": [
+            "R13"
+          ],
+          "item_missing_or_noncomparable": [
+            "R04",
+            "R25",
+            "R28N",
+            "R31"
+          ],
+          "no_contact": [
+            "R01"
+          ],
+          "not_drawn": [
+            "R10",
+            "R34"
+          ],
+          "refused": [
+            "R16N",
+            "R37"
+          ],
+          "window_unclosed": [
+            "R19",
+            "R40N"
+          ]
+        },
+        "structural_limits": [
+          "R07",
+          "R22"
+        ]
+      },
+      {
+        "round": "S3",
+        "unit": "relationship",
+        "dimension": "上门协调",
+        "group": "近郊",
+        "blocks": {
+          "consent_contact_blocked": [
+            "R03"
+          ],
+          "consent_publication_blocked": [
+            "R24"
+          ],
+          "ineligible": [
+            "R06",
+            "R27"
+          ],
+          "item_missing_or_noncomparable": [
+            "R21",
+            "R39"
+          ],
+          "no_contact": [
+            "R15N",
+            "R36"
+          ],
+          "not_drawn": [
+            "R18",
+            "R42"
+          ],
+          "refused": [
+            "R09",
+            "R30"
+          ],
+          "window_unclosed": [
+            "R12",
+            "R33"
+          ]
+        },
+        "structural_limits": [
+          "R03",
+          "R24"
+        ]
+      },
+      {
+        "round": "S3",
+        "unit": "relationship",
+        "dimension": "上门协调",
+        "group": "有沟通支持需求",
+        "blocks": {
+          "consent_publication_blocked": [
+            "R08"
+          ],
+          "ineligible": [
+            "R20",
+            "R41"
+          ],
+          "item_missing_or_noncomparable": [
+            "R11",
+            "R14",
+            "R17",
+            "R32",
+            "R35",
+            "R38"
+          ],
+          "no_contact": [
+            "R29"
+          ],
+          "not_drawn": [
+            "R02",
+            "R26"
+          ],
+          "refused": [
+            "R23"
+          ],
+          "window_unclosed": [
+            "R05"
+          ]
+        },
+        "structural_limits": [
+          "R08"
+        ]
+      }
+    ],
+    "时间负担": [
+      {
+        "round": "S1",
+        "unit": "caregiver",
+        "dimension": "时间负担",
+        "group": "城区",
+        "blocks": {
+          "ineligible": [
+            "C13"
+          ],
+          "no_contact": [
+            "C01",
+            "C22"
+          ],
+          "not_drawn": [
+            "C10",
+            "C34"
+          ],
+          "refused": [
+            "C16",
+            "C37"
+          ],
+          "window_unclosed": [
+            "C19",
+            "C40"
+          ]
+        },
+        "structural_limits": []
+      },
+      {
+        "round": "S1",
+        "unit": "caregiver",
+        "dimension": "时间负担",
+        "group": "近郊",
+        "blocks": {
+          "ineligible": [
+            "C05",
+            "C27"
+          ],
+          "no_contact": [
+            "C15",
+            "C36"
+          ],
+          "not_drawn": [
+            "C18",
+            "C42"
+          ],
+          "refused": [
+            "C09",
+            "C30"
+          ],
+          "window_unclosed": [
+            "C12",
+            "C33"
+          ]
+        },
+        "structural_limits": []
+      },
+      {
+        "round": "S1",
+        "unit": "caregiver",
+        "dimension": "时间负担",
+        "group": "有沟通支持需求",
+        "blocks": {
+          "ineligible": [
+            "C05",
+            "C20",
+            "C41"
+          ],
+          "no_contact": [
+            "C29"
+          ],
+          "not_drawn": [
+            "C02",
+            "C26"
+          ],
+          "refused": [
+            "C23"
+          ]
+        },
+        "structural_limits": []
+      },
+      {
+        "round": "S2",
+        "unit": "caregiver",
+        "dimension": "时间负担",
+        "group": "城区",
+        "blocks": {
+          "consent_publication_blocked": [
+            "C07"
+          ],
+          "ineligible": [
+            "C13"
+          ],
+          "no_contact": [
+            "C01",
+            "C22"
+          ],
+          "not_drawn": [
+            "C10",
+            "C34"
+          ],
+          "refused": [
+            "C37",
+            "C86"
+          ],
+          "window_unclosed": [
+            "C110",
+            "C19"
+          ]
+        },
+        "structural_limits": [
+          "C07"
+        ]
+      },
+      {
+        "round": "S2",
+        "unit": "caregiver",
+        "dimension": "时间负担",
+        "group": "近郊",
+        "blocks": {
+          "consent_publication_blocked": [
+            "C24"
+          ],
+          "ineligible": [
+            "C05",
+            "C27"
+          ],
+          "no_contact": [
+            "C36",
+            "C85"
+          ],
+          "not_drawn": [
+            "C18",
+            "C42"
+          ],
+          "refused": [
+            "C09",
+            "C30"
+          ],
+          "window_unclosed": [
+            "C12",
+            "C33"
+          ]
+        },
+        "structural_limits": [
+          "C24"
+        ]
+      },
+      {
+        "round": "S2",
+        "unit": "caregiver",
+        "dimension": "时间负担",
+        "group": "有沟通支持需求",
+        "blocks": {
+          "consent_publication_blocked": [
+            "C07"
+          ],
+          "ineligible": [
+            "C05",
+            "C20",
+            "C41"
+          ],
+          "no_contact": [
+            "C29"
+          ],
+          "not_drawn": [
+            "C02",
+            "C26"
+          ],
+          "refused": [
+            "C23"
+          ]
+        },
+        "structural_limits": [
+          "C07"
+        ]
+      },
+      {
+        "round": "S3",
+        "unit": "caregiver",
+        "dimension": "时间负担",
+        "group": "城区",
+        "blocks": {
+          "consent_contact_blocked": [
+            "C22"
+          ],
+          "consent_publication_blocked": [
+            "C07"
+          ],
+          "ineligible": [
+            "C13"
+          ],
+          "item_missing_or_noncomparable": [
+            "C04",
+            "C25",
+            "C31",
+            "C98"
+          ],
+          "no_contact": [
+            "C01"
+          ],
+          "not_drawn": [
+            "C10",
+            "C34"
+          ],
+          "refused": [
+            "C37",
+            "C86"
+          ],
+          "window_unclosed": [
+            "C110",
+            "C19"
+          ]
+        },
+        "structural_limits": [
+          "C07",
+          "C22"
+        ]
+      },
+      {
+        "round": "S3",
+        "unit": "caregiver",
+        "dimension": "时间负担",
+        "group": "近郊",
+        "blocks": {
+          "consent_contact_blocked": [
+            "C03"
+          ],
+          "consent_publication_blocked": [
+            "C24"
+          ],
+          "ineligible": [
+            "C05",
+            "C27"
+          ],
+          "item_missing_or_noncomparable": [
+            "C21",
+            "C39"
+          ],
+          "no_contact": [
+            "C36",
+            "C85"
+          ],
+          "not_drawn": [
+            "C18",
+            "C42"
+          ],
+          "refused": [
+            "C09",
+            "C30"
+          ],
+          "window_unclosed": [
+            "C12",
+            "C33"
+          ]
+        },
+        "structural_limits": [
+          "C03",
+          "C24"
+        ]
+      },
+      {
+        "round": "S3",
+        "unit": "caregiver",
+        "dimension": "时间负担",
+        "group": "有沟通支持需求",
+        "blocks": {
+          "consent_publication_blocked": [
+            "C07"
+          ],
+          "ineligible": [
+            "C05",
+            "C20",
+            "C41"
+          ],
+          "item_missing_or_noncomparable": [
+            "C11",
+            "C14",
+            "C17",
+            "C32",
+            "C35",
+            "C38"
+          ],
+          "no_contact": [
+            "C29"
+          ],
+          "not_drawn": [
+            "C02",
+            "C26"
+          ],
+          "refused": [
+            "C23"
+          ]
+        },
+        "structural_limits": [
+          "C07"
+        ]
+      }
+    ]
+  },
+  "再访计划": {
+    "评分规则": "五项等权 0/1：跨轮影响、共同队列趋势、填补无答题组、高设计权重(<=0.25)、电话可补；同分按家庭编号排序",
+    "家庭候选与回查依据": [
+      {
+        "household": "H02",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 5.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 1.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 1.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S2": "phone",
+          "S3": "phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R03",
+            "household": "H02",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R04",
+            "household": "H02",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C03",
+            "household": "H02",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C04",
+            "household": "H02",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R04",
+            "household": "H02",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C04",
+            "household": "H02",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R04",
+            "household": "H02",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C04",
+            "household": "H02",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H39",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 5.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 1.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 1.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S2": "phone",
+          "S3": "phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R39",
+            "household": "H39",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C39",
+            "household": "H39",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R39",
+            "household": "H39",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.25,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C39",
+            "household": "H39",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.25,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R39",
+            "household": "H39",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C39",
+            "household": "H39",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": true,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H11",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 4.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 1.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S2": "phone",
+          "S3": "phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R11",
+            "household": "H11",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C11",
+            "household": "H11",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R11",
+            "household": "H11",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C11",
+            "household": "H11",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R11",
+            "household": "H11",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C11",
+            "household": "H11",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H12",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 4.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 0.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 1.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S2": "phone",
+          "S3": "phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R12",
+            "household": "H12",
+            "group": "近郊",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C12",
+            "household": "H12",
+            "group": "近郊",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R12",
+            "household": "H12",
+            "group": "近郊",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C12",
+            "household": "H12",
+            "group": "近郊",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R12",
+            "household": "H12",
+            "group": "近郊",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C12",
+            "household": "H12",
+            "group": "近郊",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H14",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 4.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 1.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S2": "phone",
+          "S3": "phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R14",
+            "household": "H14",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C14",
+            "household": "H14",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R14",
+            "household": "H14",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C14",
+            "household": "H14",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R14",
+            "household": "H14",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C14",
+            "household": "H14",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H17",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 4.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 1.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S2": "phone",
+          "S3": "phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R17",
+            "household": "H17",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C17",
+            "household": "H17",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R17",
+            "household": "H17",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C17",
+            "household": "H17",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R17",
+            "household": "H17",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C17",
+            "household": "H17",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H21",
+        "mode": "accessible_phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 4.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 1.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 1.0,
+          "无沟通障碍可补(=1)": 0.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S2": "accessible_phone",
+          "S3": "accessible_phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R21",
+            "household": "H21",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C21",
+            "household": "H21",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R21",
+            "household": "H21",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C21",
+            "household": "H21",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.25,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R21",
+            "household": "H21",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C21",
+            "household": "H21",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": true,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H25",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 4.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 1.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S2": "phone",
+          "S3": "phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R25",
+            "household": "H25",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C25",
+            "household": "H25",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R25",
+            "household": "H25",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C25",
+            "household": "H25",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R25",
+            "household": "H25",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C25",
+            "household": "H25",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H31",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 4.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 1.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S2": "phone",
+          "S3": "phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R31",
+            "household": "H31",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C31",
+            "household": "H31",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R31",
+            "household": "H31",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C31",
+            "household": "H31",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R31",
+            "household": "H31",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C31",
+            "household": "H31",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H32",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 4.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 1.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S3": "phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R32",
+            "household": "H32",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C32",
+            "household": "H32",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R32",
+            "household": "H32",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C32",
+            "household": "H32",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R32",
+            "household": "H32",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C32",
+            "household": "H32",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H33",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 4.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 0.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 1.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S3": "phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R33",
+            "household": "H33",
+            "group": "近郊",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C33",
+            "household": "H33",
+            "group": "近郊",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R33",
+            "household": "H33",
+            "group": "近郊",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C33",
+            "household": "H33",
+            "group": "近郊",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R33",
+            "household": "H33",
+            "group": "近郊",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C33",
+            "household": "H33",
+            "group": "近郊",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H35",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 4.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 1.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": false,
+        "plan_modes": {},
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R35",
+            "household": "H35",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C35",
+            "household": "H35",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R35",
+            "household": "H35",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C35",
+            "household": "H35",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R35",
+            "household": "H35",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C35",
+            "household": "H35",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H36",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 4.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 0.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 1.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": false,
+        "plan_modes": {},
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R36",
+            "household": "H36",
+            "group": "近郊",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C36",
+            "household": "H36",
+            "group": "近郊",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R36",
+            "household": "H36",
+            "group": "近郊",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C36",
+            "household": "H36",
+            "group": "近郊",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R36",
+            "household": "H36",
+            "group": "近郊",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C36",
+            "household": "H36",
+            "group": "近郊",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H38",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 4.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 1.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": false,
+        "plan_modes": {},
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R38",
+            "household": "H38",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C38",
+            "household": "H38",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R38",
+            "household": "H38",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C38",
+            "household": "H38",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R38",
+            "household": "H38",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C38",
+            "household": "H38",
+            "group": "有沟通支持需求",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H01",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 3.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 0.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": false,
+        "plan_modes": {},
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R01",
+            "household": "H01",
+            "group": "城区",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C01",
+            "household": "H01",
+            "group": "城区",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R01",
+            "household": "H01",
+            "group": "城区",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C01",
+            "household": "H01",
+            "group": "城区",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R01",
+            "household": "H01",
+            "group": "城区",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C01",
+            "household": "H01",
+            "group": "城区",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H03",
+        "mode": "phone",
+        "existing_appointments": 1,
+        "max_tries": 2,
+        "score": 3.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 0.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": false,
+        "plan_modes": {},
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R05",
+            "household": "H03",
+            "group": "有沟通支持需求",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R05",
+            "household": "H03",
+            "group": "有沟通支持需求",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R05",
+            "household": "H03",
+            "group": "有沟通支持需求",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H15",
+        "mode": "accessible_phone",
+        "existing_appointments": 1,
+        "max_tries": 2,
+        "score": 3.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 0.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 1.0,
+          "无沟通障碍可补(=1)": 0.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S2": "accessible_phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R15",
+            "household": "H15",
+            "group": "近郊",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C15",
+            "household": "H15",
+            "group": "近郊",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R15N",
+            "household": "H15",
+            "group": "近郊",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C85",
+            "household": "H15",
+            "group": "近郊",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R15N",
+            "household": "H15",
+            "group": "近郊",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C85",
+            "household": "H15",
+            "group": "近郊",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H19",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 3.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 0.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": false,
+        "plan_modes": {},
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R19",
+            "household": "H19",
+            "group": "城区",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C19",
+            "household": "H19",
+            "group": "城区",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R19",
+            "household": "H19",
+            "group": "城区",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C19",
+            "household": "H19",
+            "group": "城区",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R19",
+            "household": "H19",
+            "group": "城区",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C19",
+            "household": "H19",
+            "group": "城区",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H22",
+        "mode": "phone",
+        "existing_appointments": 1,
+        "max_tries": 2,
+        "score": 3.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 0.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": false,
+        "plan_modes": {},
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R22",
+            "household": "H22",
+            "group": "城区",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C22",
+            "household": "H22",
+            "group": "城区",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R22",
+            "household": "H22",
+            "group": "城区",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C22",
+            "household": "H22",
+            "group": "城区",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H24",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 3.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 0.0,
+          "共同队列可补趋势(=1)": 0.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 1.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": false,
+        "plan_modes": {},
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R24",
+            "household": "H24",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C24",
+            "household": "H24",
+            "group": "近郊",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.25,
+            "in_common_cohort": false,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H28",
+        "mode": "accessible_phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 3.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 1.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 0.0
+        },
+        "selected": true,
+        "plan_modes": {
+          "S2": "accessible_phone",
+          "S3": "accessible_phone"
+        },
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R28",
+            "household": "H28",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C28",
+            "household": "H28",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R28N",
+            "household": "H28",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C98",
+            "household": "H28",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R28N",
+            "household": "H28",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C98",
+            "household": "H28",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": true,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H29",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 3.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 0.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": false,
+        "plan_modes": {},
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R29",
+            "household": "H29",
+            "group": "有沟通支持需求",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C29",
+            "household": "H29",
+            "group": "有沟通支持需求",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R29",
+            "household": "H29",
+            "group": "有沟通支持需求",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C29",
+            "household": "H29",
+            "group": "有沟通支持需求",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R29",
+            "household": "H29",
+            "group": "有沟通支持需求",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C29",
+            "household": "H29",
+            "group": "有沟通支持需求",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H40",
+        "mode": "phone",
+        "existing_appointments": 0,
+        "max_tries": 2,
+        "score": 3.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 1.0,
+          "共同队列可补趋势(=1)": 0.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 1.0
+        },
+        "selected": false,
+        "plan_modes": {},
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R40",
+            "household": "H40",
+            "group": "城区",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C40",
+            "household": "H40",
+            "group": "城区",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "relationship",
+            "unit_id": "R40N",
+            "household": "H40",
+            "group": "城区",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S2",
+            "unit_kind": "caregiver",
+            "unit_id": "C110",
+            "household": "H40",
+            "group": "城区",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "relationship",
+            "unit_id": "R40N",
+            "household": "H40",
+            "group": "城区",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S3",
+            "unit_kind": "caregiver",
+            "unit_id": "C110",
+            "household": "H40",
+            "group": "城区",
+            "reason": "unclosed",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          }
+        ]
+      },
+      {
+        "household": "H04",
+        "mode": "accessible_phone",
+        "existing_appointments": 2,
+        "max_tries": 2,
+        "score": 1.0,
+        "score_parts": {
+          "影响轮数(跨轮=1)": 0.0,
+          "共同队列可补趋势(=1)": 0.0,
+          "填补无答题组(=1)": 1.0,
+          "高设计权重(中位数以上=1)": 0.0,
+          "无沟通障碍可补(=1)": 0.0
+        },
+        "selected": false,
+        "plan_modes": {},
+        "pending": [
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R07",
+            "household": "H04",
+            "group": "城区",
+            "reason": "item_missing",
+            "dimension": "时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "relationship",
+            "unit_id": "R08",
+            "household": "H04",
+            "group": "有沟通支持需求",
+            "reason": "no_contact",
+            "dimension": "上门协调,时间负担",
+            "probability": 0.5,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C07",
+            "household": "H04",
+            "group": "城区",
+            "reason": "no_contact",
+            "dimension": "上门协调",
+            "probability": 0.75,
+            "in_common_cohort": false,
+            "support_gap": true
+          },
+          {
+            "round_id": "S1",
+            "unit_kind": "caregiver",
+            "unit_id": "C07",
+            "household": "H04",
+            "group": "有沟通支持需求",
+            "reason": "no_contact",
+            "dimension": "上门协调",
+            "probability": 0.75,
+            "in_common_cohort": false,
+            "support_gap": true
+          }
+        ]
+      }
+    ],
+    "逐轮分配": {
+      "S1": {
+        "slots": {},
+        "used": {},
+        "selected_households": [],
+        "unselected": [
+          {
+            "household": "H01",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H02",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H03",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H04",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H11",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H12",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H14",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H15",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H17",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H19",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H21",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H22",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H24",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H25",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H28",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H29",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H31",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H32",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H33",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H35",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H36",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H38",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H39",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          },
+          {
+            "household": "H40",
+            "reason": "S1 无再访资源登记，缺证仅作结论限制"
+          }
+        ],
+        "no_substitution_rule": "拒答或无法联系产生的空槽不递补，保留原设计概率"
+      },
+      "S2": {
+        "slots": {
+          "phone": 8,
+          "accessible_phone": 3
+        },
+        "used": {
+          "phone": 8,
+          "accessible_phone": 3
+        },
+        "selected_households": [
+          "H02",
+          "H39",
+          "H11",
+          "H12",
+          "H14",
+          "H17",
+          "H25",
+          "H31",
+          "H21",
+          "H15",
+          "H28"
+        ],
+        "unselected": [
+          {
+            "household": "H32",
+            "reason": "S2 phone 槽位不足"
+          },
+          {
+            "household": "H33",
+            "reason": "S2 phone 槽位不足"
+          },
+          {
+            "household": "H35",
+            "reason": "S2 phone 槽位不足"
+          },
+          {
+            "household": "H36",
+            "reason": "S2 phone 槽位不足"
+          },
+          {
+            "household": "H38",
+            "reason": "S2 phone 槽位不足"
+          },
+          {
+            "household": "H01",
+            "reason": "S2 phone 槽位不足"
+          },
+          {
+            "household": "H03",
+            "reason": "S2 phone 槽位不足"
+          },
+          {
+            "household": "H19",
+            "reason": "S2 phone 槽位不足"
+          },
+          {
+            "household": "H22",
+            "reason": "S2 phone 槽位不足"
+          },
+          {
+            "household": "H29",
+            "reason": "S2 phone 槽位不足"
+          },
+          {
+            "household": "H40",
+            "reason": "S2 phone 槽位不足"
+          }
+        ],
+        "no_substitution_rule": "拒答或无法联系产生的空槽不递补，保留原设计概率"
+      },
+      "S3": {
+        "slots": {
+          "phone": 10,
+          "accessible_phone": 2
+        },
+        "used": {
+          "phone": 10,
+          "accessible_phone": 2
+        },
+        "selected_households": [
+          "H02",
+          "H39",
+          "H11",
+          "H12",
+          "H14",
+          "H17",
+          "H25",
+          "H31",
+          "H32",
+          "H33",
+          "H21",
+          "H28"
+        ],
+        "unselected": [
+          {
+            "household": "H35",
+            "reason": "S3 phone 槽位不足"
+          },
+          {
+            "household": "H36",
+            "reason": "S3 phone 槽位不足"
+          },
+          {
+            "household": "H38",
+            "reason": "S3 phone 槽位不足"
+          },
+          {
+            "household": "H01",
+            "reason": "S3 phone 槽位不足"
+          },
+          {
+            "household": "H03",
+            "reason": "S3 phone 槽位不足"
+          },
+          {
+            "household": "H19",
+            "reason": "S3 phone 槽位不足"
+          },
+          {
+            "household": "H29",
+            "reason": "S3 phone 槽位不足"
+          },
+          {
+            "household": "H40",
+            "reason": "S3 phone 槽位不足"
+          },
+          {
+            "household": "H15",
+            "reason": "家庭联系次数已达上限"
+          }
+        ],
+        "no_substitution_rule": "拒答或无法联系产生的空槽不递补，保留原设计概率"
+      }
+    },
+    "同意撤回导致的结构性限制": [
+      {
+        "household": "H02",
+        "rounds": [
+          "S2",
+          "S3"
+        ],
+        "publication_blocked": false,
+        "contact_blocked": true,
+        "links": [
+          "R03"
+        ],
+        "limitation": "该范围无法取得新证据，结论限制按登记适用范围说明"
+      },
+      {
+        "household": "H04",
+        "rounds": [
+          "S2",
+          "S3"
+        ],
+        "publication_blocked": true,
+        "contact_blocked": true,
+        "links": [
+          "R07",
+          "R08"
+        ],
+        "limitation": "该范围无法取得新证据，结论限制按登记适用范围说明"
+      },
+      {
+        "household": "H22",
+        "rounds": [
+          "S3"
+        ],
+        "publication_blocked": false,
+        "contact_blocked": true,
+        "links": [
+          "R22"
+        ],
+        "limitation": "该范围无法取得新证据，结论限制按登记适用范围说明"
+      },
+      {
+        "household": "H24",
+        "rounds": [
+          "S2",
+          "S3"
+        ],
+        "publication_blocked": true,
+        "contact_blocked": false,
+        "links": [
+          "R24"
+        ],
+        "limitation": "该范围无法取得新证据，结论限制按登记适用范围说明"
+      }
+    ]
+  },
+  "结论摘要": [
+    "## 摘要：调查能支持什么、不能支持什么",
+    "",
+    "### 可支持的结论（S1→S2，共同队列、共同刻度）",
+    "- **上门协调**：共同队列 7 个同一统计对象，加权均值 3.0 → 2.3333，变化 -0.6667（下降）；三组在公开敏感性范围内方向均不翻转。更换照护者与新加入对象已剔除，不计入同比。",
+    "- **时间负担**：共同队列 12 个同一统计对象，加权均值 2.0667 → 4.4，变化 2.3333（上升）；三组在公开敏感性范围内方向均不翻转。更换照护者与新加入对象已剔除，不计入同比。",
+    "",
+    "### 当前不能支持的结论",
+    "- **S2→S3 的任何同比方向**：S3 有联系处置但 answers 表零条可比答卷，共同队列零配对，敏感性两端均不可判定；这是数据缺口而非负担下降证据。",
+    "- **组间均值的细粒度比较**：多数组有效样本量 ESS 低于 5，已在估计表逐组标注支撑不足，未用其他组均值替补。",
+    "- **同意撤回范围的结论**：H04（C07 全部撤回）、H24（C24 对外分析撤回）、H22-S3 与 H02 的 C03（联系撤回）只能陈述剩余限制，不能再取新证据。",
+    "",
+    "### 再访资源如何投放",
+    "- S2：phone=8；accessible_phone=3 个槽位全部排满，入选 11 户（含无障碍沟通家庭），11 户保留未入选回查原因；拒答空槽不递补。",
+    "- S3：phone=10；accessible_phone=2 个槽位全部排满，入选 12 户（含无障碍沟通家庭），9 户保留未入选回查原因；拒答空槽不递补。",
+    "- 同一家庭跨轮合并联系并受每家庭 2 次上限约束，双站不会重复打扰。",
+    ""
+  ]
+}
